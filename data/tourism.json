@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "sourceCount": 3
   },
   "places": [
@@ -427,6 +427,30 @@
     }
   ],
   "updates": [
+    {
+      "id": "www-okinawastory-jp-mahaeblog-p-20242",
+      "category": "nature",
+      "date": "2026-12-08",
+      "sourceName": {
+        "ja": "Okinawa Story",
+        "en": "Okinawa Story",
+        "zh": "Okinawa Story",
+        "ko": "Okinawa Story"
+      },
+      "title": {
+        "ja": "2026.12.08 マハエブログ 「シーサークッキー 国際通り本店」へ行ってきました♪",
+        "en": "2026.12.08 マハエブログ 「シーサークッキー 国際通り本店」へ行ってきました♪",
+        "zh": "2026.12.08 マハエブログ 「シーサークッキー 国際通り本店」へ行ってきました♪",
+        "ko": "2026.12.08 マハエブログ 「シーサークッキー 国際通り本店」へ行ってきました♪"
+      },
+      "summary": {
+        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
+        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
+        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
+        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
+      },
+      "url": "https://www.okinawastory.jp/mahaeblog/?p=20242"
+    },
     {
       "id": "www-naha-navi-or-jp-sitepage-transportation",
       "category": "nature",
@@ -1122,30 +1146,6 @@
         "ko": "Naha Navi에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
       },
       "url": "https://www.naha-navi.or.jp/sitepage/access-naha/"
-    },
-    {
-      "id": "www-okinawastory-jp-news-important-4745",
-      "category": "nature",
-      "date": "2026-11-06",
-      "sourceName": {
-        "ja": "Okinawa Story",
-        "en": "Okinawa Story",
-        "zh": "Okinawa Story",
-        "ko": "Okinawa Story"
-      },
-      "title": {
-        "ja": "2026.11.05 首里城正殿の観覧について",
-        "en": "2026.11.05 首里城正殿の観覧について",
-        "zh": "2026.11.05 首里城正殿の観覧について",
-        "ko": "2026.11.05 首里城正殿の観覧について"
-      },
-      "summary": {
-        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
-        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
-        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
-        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
-      },
-      "url": "https://www.okinawastory.jp/news/important/4745"
     }
   ]
 }
