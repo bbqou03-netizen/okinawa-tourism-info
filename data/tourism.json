@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "sourceCount": 3
   },
   "places": [
@@ -428,6 +428,54 @@
   ],
   "updates": [
     {
+      "id": "www-okinawastory-jp-news-tourism-4488",
+      "category": "event",
+      "date": "2026-12-25",
+      "sourceName": {
+        "ja": "Okinawa Story",
+        "en": "Okinawa Story",
+        "zh": "Okinawa Story",
+        "ko": "Okinawa Story"
+      },
+      "title": {
+        "ja": "NEW 2026.12.23 観光ニュース 沖縄イルミネーション・クリスマスイベントまとめ 2026",
+        "en": "NEW 2026.12.23 観光ニュース 沖縄イルミネーション・クリスマスイベントまとめ 2026",
+        "zh": "NEW 2026.12.23 観光ニュース 沖縄イルミネーション・クリスマスイベントまとめ 2026",
+        "ko": "NEW 2026.12.23 観光ニュース 沖縄イルミネーション・クリスマスイベントまとめ 2026"
+      },
+      "summary": {
+        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
+        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
+        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
+        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
+      },
+      "url": "https://www.okinawastory.jp/news/tourism/4488"
+    },
+    {
+      "id": "www-okinawastory-jp-news-tourism-3876",
+      "category": "event",
+      "date": "2026-12-25",
+      "sourceName": {
+        "ja": "Okinawa Story",
+        "en": "Okinawa Story",
+        "zh": "Okinawa Story",
+        "ko": "Okinawa Story"
+      },
+      "title": {
+        "ja": "2026.12.24 観光ニュース 沖縄の「やちむん」イベント・スポット！2026-2027",
+        "en": "2026.12.24 観光ニュース 沖縄の「やちむん」イベント・スポット！2026-2027",
+        "zh": "2026.12.24 観光ニュース 沖縄の「やちむん」イベント・スポット！2026-2027",
+        "ko": "2026.12.24 観光ニュース 沖縄の「やちむん」イベント・スポット！2026-2027"
+      },
+      "summary": {
+        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
+        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
+        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
+        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
+      },
+      "url": "https://www.okinawastory.jp/news/tourism/3876"
+    },
+    {
       "id": "visitokinawajapan-com-discover",
       "category": "nature",
       "date": "2026-12-24",
@@ -740,30 +788,6 @@
       "url": "https://www.naha-navi.or.jp/event/"
     },
     {
-      "id": "www-naha-navi-or-jp-sightseeing",
-      "category": "nature",
-      "date": "2026-12-11",
-      "sourceName": {
-        "ja": "Naha Navi",
-        "en": "Naha Navi",
-        "zh": "Naha Navi",
-        "ko": "Naha Navi"
-      },
-      "title": {
-        "ja": "那覇市の観光",
-        "en": "那覇市の観光",
-        "zh": "那覇市の観光",
-        "ko": "那覇市の観光"
-      },
-      "summary": {
-        "ja": "Naha Naviから収集した観光関連リンクです。公式ページで詳細を確認してください。",
-        "en": "A tourism-related link collected from Naha Navi. Check the official page for details.",
-        "zh": "从 Naha Navi 收集的观光相关链接。请在官方页面确认详细信息。",
-        "ko": "Naha Navi에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
-      },
-      "url": "https://www.naha-navi.or.jp/sightseeing/"
-    },
-    {
       "id": "www-okinawastory-jp-news-tourism-4762",
       "category": "event",
       "date": "2026-12-11",
@@ -786,6 +810,30 @@
         "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
       },
       "url": "https://www.okinawastory.jp/news/tourism/4762"
+    },
+    {
+      "id": "www-naha-navi-or-jp-sightseeing",
+      "category": "nature",
+      "date": "2026-12-11",
+      "sourceName": {
+        "ja": "Naha Navi",
+        "en": "Naha Navi",
+        "zh": "Naha Navi",
+        "ko": "Naha Navi"
+      },
+      "title": {
+        "ja": "那覇市の観光",
+        "en": "那覇市の観光",
+        "zh": "那覇市の観光",
+        "ko": "那覇市の観光"
+      },
+      "summary": {
+        "ja": "Naha Naviから収集した観光関連リンクです。公式ページで詳細を確認してください。",
+        "en": "A tourism-related link collected from Naha Navi. Check the official page for details.",
+        "zh": "从 Naha Navi 收集的观光相关链接。请在官方页面确认详细信息。",
+        "ko": "Naha Navi에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
+      },
+      "url": "https://www.naha-navi.or.jp/sightseeing/"
     },
     {
       "id": "www-naha-navi-or-jp-sitepage-welcome",
@@ -1098,54 +1146,6 @@
         "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
       },
       "url": "https://www.okinawastory.jp/news/tourism/4751"
-    },
-    {
-      "id": "www-okinawastory-jp-news-tourism-4736",
-      "category": "nature",
-      "date": "2026-11-25",
-      "sourceName": {
-        "ja": "Okinawa Story",
-        "en": "Okinawa Story",
-        "zh": "Okinawa Story",
-        "ko": "Okinawa Story"
-      },
-      "title": {
-        "ja": "NEW 2026.11.25 観光ニュース 沖縄のニューオープンスポット 2026年9月",
-        "en": "NEW 2026.11.25 観光ニュース 沖縄のニューオープンスポット 2026年9月",
-        "zh": "NEW 2026.11.25 観光ニュース 沖縄のニューオープンスポット 2026年9月",
-        "ko": "NEW 2026.11.25 観光ニュース 沖縄のニューオープンスポット 2026年9月"
-      },
-      "summary": {
-        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
-        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
-        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
-        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
-      },
-      "url": "https://www.okinawastory.jp/news/tourism/4736"
-    },
-    {
-      "id": "www-okinawastory-jp-news-notice-4628",
-      "category": "nature",
-      "date": "2026-11-24",
-      "sourceName": {
-        "ja": "Okinawa Story",
-        "en": "Okinawa Story",
-        "zh": "Okinawa Story",
-        "ko": "Okinawa Story"
-      },
-      "title": {
-        "ja": "2025.12.17 那覇空港 ターミナルビル１F接車帯供用開始について",
-        "en": "2025.12.17 那覇空港 ターミナルビル１F接車帯供用開始について",
-        "zh": "2025.12.17 那覇空港 ターミナルビル１F接車帯供用開始について",
-        "ko": "2025.12.17 那覇空港 ターミナルビル１F接車帯供用開始について"
-      },
-      "summary": {
-        "ja": "Okinawa Storyから収集した観光関連リンクです。公式ページで詳細を確認してください。",
-        "en": "A tourism-related link collected from Okinawa Story. Check the official page for details.",
-        "zh": "从 Okinawa Story 收集的观光相关链接。请在官方页面确认详细信息。",
-        "ko": "Okinawa Story에서 수집한 관광 관련 링크입니다. 공식 페이지에서 자세한 내용을 확인해 주세요."
-      },
-      "url": "https://www.okinawastory.jp/news/notice/4628"
     }
   ]
 }
